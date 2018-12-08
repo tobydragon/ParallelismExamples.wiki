@@ -1,2 +1,7 @@
-* [MPI and openMP book](https://bitbucket.org/VictorEijkhout/parallel-computing-book/src/7238cedd075f59a840ae72def47e004aab669811/EijkhoutParComp.pdf?at=default&fileviewer=file-view-default)
+# C++
+* MPI and openMP book
+  * [pdf](https://bitbucket.org/VictorEijkhout/parallel-computing-book/src/7238cedd075f59a840ae72def47e004aab669811/EijkhoutParComp.pdf?at=default&fileviewer=file-view-default)
   * [html version](http://pages.tacc.utexas.edu/~eijkhout/pcse/html/)
+
+# python
+* [Problems with CPU intensive parallelism in Python, the GIL](https://wiki.python.org/moin/GlobalInterpreterLock)
