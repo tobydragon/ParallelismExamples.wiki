@@ -1,3 +1,6 @@
+# General Information
+* https://medium.com/from-the-scratch/dont-be-confused-between-concurrency-and-parallelism-eac8e703943a
+
 # C++
 * installation on mac
   * https://iscinumpy.gitlab.io/post/omp-on-high-sierra/
